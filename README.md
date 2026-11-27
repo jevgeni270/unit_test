@@ -457,3 +457,31 @@ Sinu GitHubi repositoorium peab sisaldama:
 - [TodoMVC testkeskkond](https://demo.playwright.dev/todomvc/)
 
 **Edu testimisel!**
+
+## 13. Töö esitamine
+
+Esita õpetajale oma GitHubi repositooriumi link.
+
+Enne esitamist kontrolli:
+- [x] Test 1 töötab.
+- [x] Test 2 on valmis ja töötab.
+- [x] Test 3 on valmis ja töötab.
+- [x] Kõik testid on käivitatud.
+- [x] README lõpus on vastused küsimustele.
+
+### Vastused küsimustele
+
+1. **Mis vahe on manuaalsel ja automaatsel UI-testimisel?**  
+   Manuaalsel testimisel teeb testija kõik tegevused brauseris käsitsi ja kontrollib silmaga, kas kõik töötab. Automaatsel UI-testimisel teeb neid tegevusi ja kontrolle programm (skript), mis on kiirem ja aitab vältida inimlikke vigu.
+
+2. **Mida kontrollib sinu esimene test?**  
+   Esimene test kontrollib, kas kasutaja saab tekstiväljale sisestada uue ülesande ("Õpi UI testimist"), vajutada Enterit ning kas see ülesanne ilmub seejärel nimekirja nähtavale.
+
+3. **Miks kasutatakse Playwrighti testides `expect()`?**  
+   `expect()` funktsiooni kasutatakse selleks, et kontrollida, kas veebilehe tegelik olek vastab oodatud tulemusele (näiteks kas element on nähtav, märkeruut märgitud või element kustutatud).
+
+4. **Mida tähendab `passed` ja mida tähendab `failed`?**  
+   `passed` tähendab, et test läbis edukalt ja tegelik tulemus vastas ootustele. `failed` tähendab, et test ebaõnnestus ehk midagi läks valesti ja oodatud tulemust ei saavutatud.
+
+5. **Kas ebaõnnestunud test tähendab alati, et veebirakenduses on viga? Selgita.**  
+   Ei tähenda alati. Viga võib olla ka testikoodis endas (näiteks kasutati valet lokaatorit, tehti trükiviga otsitavas tekstis või määrati vale oodatud tulemus) või oli ajutine probleem internetiühendusega.
